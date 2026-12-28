@@ -5,7 +5,8 @@ Finnish, Norwegian and English sounds for the word lists and listening practice 
 on the device. This repository is for testing: the packs will be replaced and may move. The released app doesn't use it.
 
 - `fi-listat/`, `nb-listat/`, `en-listat/`: one pack per language.
-- `*.bin`: Ogg Opus clips one after another, at most 3 MB per file. The name has the first 10 hex digits of the file's SHA-256.
+- `*.bin`: Ogg Opus clips one after another, at most 3 MB per file. The name has the first 10 hex digits of the file's SHA-256. A name
+  that starts with `x` is a file of later additions or corrections.
 - `index.json`: `files` = `[name, bytes, first clip, number of clips]`; `clips` = `[id, version, bytes]` in file order, where
   `version` is the first 6 hex digits of the clip's MD5; `words` = `text: [clip number, seconds, rank]`.
 
