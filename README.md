@@ -17,9 +17,9 @@ Every clip is synthetic speech, made offline.
 - **Finnish:** [Chatterbox Finnish](https://huggingface.co/Finnish-NLP/Chatterbox-Finnish) (Finnish-NLP, MIT; fine-tuned
   from Resemble AI's Chatterbox, MIT). The voice is modelled on a
   [LibriVox recording](https://archive.org/details/salmelan_heinatalkoot_1509_librivox) read by Harri Tapani Ylilammi
-  (public domain). The audio carries Resemble AI's inaudible Perth watermark. Some names of birds, animals, plants and fish
-  are made with [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (OpenBMB, Apache 2.0) in the same reader's voice, without
-  that watermark.
+  (public domain). The audio carries Resemble AI's inaudible Perth watermark. Some names of birds, animals, plants and fish,
+  and some words for vehicles, buildings, books and instruments, are made with
+  [VoxCPM2](https://huggingface.co/openbmb/VoxCPM2) (OpenBMB, Apache 2.0) in the same reader's voice, without that watermark.
 - **Norwegian:** [Piper](https://github.com/rhasspy/piper) voice `no_NO-talesyntese-medium` (rhasspy/piper-voices, MIT;
   trained on Språkbanken's talesyntese data, CC0).
 - **English:** Resemble AI's [Chatterbox](https://github.com/resemble-ai/chatterbox) (MIT), its built-in default voice.
